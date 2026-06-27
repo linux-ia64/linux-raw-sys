@@ -51,6 +51,8 @@ int main(void) {
     printf("#ifdef __csky__\n");
 #elif defined(__m68k__)
     printf("#ifdef __m68k__\n");
+#elif defined(__ia64__)
+    printf("#ifdef __ia64__\n");
 #else
 #error "unimplemented architecture"
 #endif
